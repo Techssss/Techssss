@@ -1,6 +1,6 @@
 # Duc Minh Nghia Nguyen
 
-<h4 align="center">Software Engineering Student · Data Engineering, Applied AI/ML & Platform Analytics</h4>
+<h4 align="center">Software Engineering Student</h4>
 
 ---
 
