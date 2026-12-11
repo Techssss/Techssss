@@ -20,7 +20,6 @@ Software Engineering student at Vietnam-Korea University (VKU), expected graduat
 - [`distributed-spray-ips`](https://github.com/Techssss/distributed-spray-ips) — Distributed password-spraying and behavioral anomaly detection across web/API logs (Python)
 - [`ftir-3d-waterfall`](https://github.com/Techssss/ftir-3d-waterfall) — Scientific 3D waterfall visualization pipeline for FTIR spectroscopy datasets (Python)
 - [`ModuleSound`](https://github.com/Techssss/ModuleSound) — Modular audio processing and healthcare data workflow (Python)
-- [`MemoryKernel`](https://github.com/Techssss/MemoryKernel) — Low-memory runtime optimization and profiling toolkit (Python)
 - [`SmartAttend`](https://github.com/Techssss/SmartAttend) — Face recognition attendance check-in workflow (JavaScript / CV)
 - [`Ecovision_DACS4`](https://github.com/Techssss/Ecovision_DACS4) — Cross-platform mobile application built with Flutter/Dart
 
